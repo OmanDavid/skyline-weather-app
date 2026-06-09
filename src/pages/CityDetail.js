@@ -54,7 +54,9 @@ function CityDetail() {
       method: 'PATCH',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ notes })
-    }).then(() => alert('Notes saved!'));
+    })
+      .then(() => alert('Notes saved!'))
+      .catch(() => alert('Failed to save notes. Make sure the server is running.'));
   }
 
   // show loading while city is being fetched

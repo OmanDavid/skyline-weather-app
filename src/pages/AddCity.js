@@ -50,7 +50,8 @@ function AddCity() {
       })
     })
       .then(res => res.json())
-      .then(() => navigate('/'));
+      .then(() => navigate('/'))
+      .catch(() => setError('Failed to save city. Make sure the server is running.'));
   }
 
   return (
